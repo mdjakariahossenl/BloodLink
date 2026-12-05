@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # BloodLink
 
 BloodLink is a blood donor and recipient application with an Android client and a Spring Boot REST API backed by PostgreSQL.
@@ -40,3 +41,6 @@ Render hosts the backend API, not the Android app. After deploying, build the An
 ```
 
 For Android emulator development, the default API URL is `http://10.0.2.2:8080/`.
+=======
+# BloodLink
+>>>>>>> d3e8749b2fbba010a72965d3e59fcea9630f6c1b
