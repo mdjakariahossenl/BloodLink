@@ -2,7 +2,8 @@ package com.bloodlink.bloodlink_backend.controller;
 
 import org.springframework.web.bind.annotation.*;
 
-import java.util.*;
+import java.util.HashMap;
+import java.util.Map;
 
 @RestController
 @RequestMapping("/api")
@@ -36,25 +37,4 @@ public class ApiController {
         return map;
     }
 
-    @GetMapping("/search-demo")
-    public List<Map<String, String>> searchDemo(
-
-            @RequestParam String blood,
-
-            @RequestParam String district) {
-
-        List<Map<String, String>> list = new ArrayList<>();
-
-        Map<String, String> donor = new HashMap<>();
-
-        donor.put("name", "Demo Donor");
-        donor.put("bloodGroup", blood);
-        donor.put("phone", "01700000000");
-        donor.put("district", district);
-        donor.put("address", "Mirpur, Dhaka");
-
-        list.add(donor);
-
-        return list;
-    }
 }

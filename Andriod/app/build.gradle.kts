@@ -5,6 +5,9 @@ plugins {
 val bloodlinkApiBaseUrl = providers.gradleProperty("bloodlinkApiBaseUrl")
     .orElse("http://10.0.2.2:8080/")
     .get()
+val releaseApiBaseUrl = providers.gradleProperty("bloodlinkApiBaseUrl")
+    .orElse("https://YOUR-SERVICE.onrender.com/")
+    .get()
 
 android {
     namespace = "com.bloodlink.app"
@@ -28,6 +31,7 @@ android {
     buildTypes {
         release {
             isMinifyEnabled = false
+            buildConfigField("String", "API_BASE_URL", "\"$releaseApiBaseUrl\"")
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"

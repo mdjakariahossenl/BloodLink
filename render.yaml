@@ -4,8 +4,9 @@ services:
     runtime: docker
     plan: free
     region: singapore
-    dockerfilePath: ./Bloodlink/bloodlink-backend/Dockerfile
-    dockerContext: ./Bloodlink/bloodlink-backend
+    rootDir: Bloodlink/bloodlink-backend
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
     healthCheckPath: /api/status
     envVars:
       - key: DATABASE_URL

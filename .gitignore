@@ -15,3 +15,12 @@ Andriod/.idea/
 Andriod/local.properties
 *.db
 *.db-*
+*.sqlite
+*.sqlite3
+*.sqlite-*
+**/.env
+**/.env.*
+!**/.env.example
+**/secrets.properties
+*.jks
+*.keystore
