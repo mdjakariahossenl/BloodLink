@@ -1,0 +1,17 @@
+# This workspace also contains downloaded tools, archives, and reports.
+/*
+!/Andriod/
+!/Bloodlink/
+!/README.md
+!/.gitignore
+!/render.yaml
+
+# Include only the backend project from the Bloodlink workspace directory.
+/Bloodlink/*
+!/Bloodlink/bloodlink-backend/
+
+# Local machine configuration, databases, and generated output.
+Andriod/.idea/
+Andriod/local.properties
+*.db
+*.db-*

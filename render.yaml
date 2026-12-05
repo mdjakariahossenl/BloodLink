@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: bloodlink-api
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./Bloodlink/bloodlink-backend/Dockerfile
+    dockerContext: ./Bloodlink/bloodlink-backend
+    healthCheckPath: /api/status
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: bloodlink-postgres
+          property: connectionString
+
+databases:
+  - name: bloodlink-postgres
+    databaseName: bloodlink
+    user: bloodlink
+    plan: free
+    region: singapore
